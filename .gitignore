@@ -1,0 +1,39 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.venv/
+venv/
+.pytest_cache/
+
+# Personal database, notes, and Obsidian vault metadata
+data/brain.db*
+data/*.db
+data/*.sqlite*
+Processed/*
+!Processed/.gitkeep
+Raw/*
+!Raw/.gitkeep
+.env
+.env.*
+!.env.example
+
+# Build & Release artifacts
+dist/
+build/
+*.tar.gz
+*.zip
+Manuale_IT.pdf
+Manual_EN.pdf
+Guida_Second_Brain.pdf
+
+# Orchestrator / IDE
+.orchestrator/
+.agents/
+dashboard.html
+orchestrator.py
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
